@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body {
+            background-color: #6592CF;
+        }
+        .flex {
+            display: flex;
+            align-items: center;
+            /* gap: 22px; */
+            div {
+                width: 300px;
+                height: 520px;
+                background-color: #243D83;
+            }
+            div:nth-child(2){
+                width: 520px ;
+                border-radius: 50%;
+                position: relative;
+                
+                z-index: 22;
+                padding: 30px;
+                background:#6592CF;
+                transform: scale(1.35);
+                justify-content: center;
+                div {
+                    width: 78%;
+                    height: 78%;
+                    border-radius: 50%;
+                    background-color: #243D83;
+                    justify-content: center;
+                    div {
+                        width: 50px;
+                        height: 50px;
+                        background-color: #EEB850;
+                    }
+                }
+                
+
+            }
+
+        }
+    </style>
+    <div class="flex">
+        <div></div>
+        <div class="flex">
+            <div class="flex">
+                <div></div>
+            </div>
+        </div>
+        <div></div>
+    </div>
+</body>
+</html>
